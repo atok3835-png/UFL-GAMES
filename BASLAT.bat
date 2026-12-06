@@ -8,7 +8,7 @@ if %errorlevel%==0 (
 )
 where python >nul 2>nul
 if %errorlevel%==0 (
-  start "" cmd /c "timeout /t 2 >nul & start http://127.0.0.1:8000/oyun_dunyam.html"
+  start "" cmd /c "timeout /t 2 >nul & start http://127.0.0.1:8000/index.html"
   python -m http.server 8000
   goto end
 )
